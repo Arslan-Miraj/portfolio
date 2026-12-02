@@ -57,26 +57,28 @@ Currently building **MadaarOS**, a School Operating System designed to connect s
 
 ---
 
+---
+
 ### Featured Projects
 
 #### 01. MadaarOS — The School Operating System
 
-A unified platform connecting school operations, academic management, attendance, transport, and communication.
+A unified platform connecting school operations, academics, attendance, transport, and communication.
 
 **Key Features**
-- Multi-tenant school architecture with isolated databases.
+- Multi-tenant architecture with separate databases per school.
 - Student admissions, academics, finance, and HR.
-- Face-recognition attendance system.
+- Face recognition attendance system.
 - Student ID card generation.
 - Transport management and tracking.
 - Parent and staff mobile applications.
 
-**Technology:** NestJS · React · TypeScript · PostgreSQL · Prisma · React Native · Expo
+**Technology:** NestJS · React · TypeScript · PostgreSQL · Prisma · React Native 
 
 **Impact:** 7 schools onboarded · Approximately 18,000 students
 
 **My Contribution:** Product architecture, full-stack development, integrations, and deployment.
 
-**Repository:** Private
+*Source code is maintained privately.*
 
 ---
