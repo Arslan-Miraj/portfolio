@@ -1,25 +1,20 @@
 # Arslan Miraj
 
-**Software Engineer | Full-Stack Developer | Product Builder**
+**Software Engineer · Full-Stack Developer · Product Builder**
 
-I build products from the ground up, from backend architecture and frontend development to deployment and production systems.
+I build software products from the ground up, focusing on scalable backend systems, thoughtful architecture, and practical user experiences.
 
-Currently building **MadaarOS**, a School Operating System connecting academic operations, attendance, transport, and communication.
+Currently building **MadaarOS**, a School Operating System designed to connect school operations through technology.
 
-### Tech Stack
+---
 
-- **Languages:** TypeScript, JavaScript, Python, PHP
-- **Backend:** Node.js, NestJS
-- **Frontend:** React
-- **Mobile:** React Native, Expo
-- **Database:** PostgreSQL, Prisma
-- **Tools:** Git, Docker
+### About Me
 
-### Featured Projects
-
-Coming soon.
+- Building and shipping real-world products.
+- Experienced with full-stack development and backend architecture.
+- Interested in AI-powered applications and automation.
+- Enjoy solving engineering problems and turning ideas into working products.
 
 ### Connect
 
-- GitHub: https://github.com/Arslan-Miraj
-- LinkedIn: https://www.linkedin.com/in/arslan-miraj/
+[GitHub](https://github.com/Arslan-Miraj) · [LinkedIn](https://www.linkedin.com/in/arslan-miraj/)
