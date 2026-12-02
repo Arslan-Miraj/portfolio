@@ -26,7 +26,7 @@ Currently building **MadaarOS**, a School Operating System designed to connect s
 **Languages**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,js,python,php" />
+  <img src="https://skillicons.dev/icons?i=ts,js,php" />
 </p>
 
 **Frontend & Mobile**
@@ -38,23 +38,45 @@ Currently building **MadaarOS**, a School Operating System designed to connect s
 **Backend**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express" />
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,laravel" />
 </p>
 
 **Databases & ORM**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,prisma" />
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,prisma" />
 </p>
 
 **Tools & Infrastructure**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,postman,vscode" />
+  <img src="https://skillicons.dev/icons?i=git,github,postman,vscode" />
 </p>
 
-**AI & Computer Vision**
-
-- OpenCV
-- MediaPipe
 - AI-assisted development (Claude, Cursor, ChatGPT)</p>
+
+---
+
+### Featured Projects
+
+#### 01. MadaarOS — The School Operating System
+
+A unified platform connecting school operations, academic management, attendance, transport, and communication.
+
+**Key Features**
+- Multi-tenant school architecture with isolated databases.
+- Student admissions, academics, finance, and HR.
+- Face-recognition attendance system.
+- Student ID card generation.
+- Transport management and tracking.
+- Parent and staff mobile applications.
+
+**Technology:** NestJS · React · TypeScript · PostgreSQL · Prisma · React Native · Expo
+
+**Impact:** 7 schools onboarded · Approximately 18,000 students
+
+**My Contribution:** Product architecture, full-stack development, integrations, and deployment.
+
+**Repository:** Private
+
+---
