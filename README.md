@@ -91,6 +91,6 @@ I'm open to opportunities, collaborations, and interesting engineering challenge
 
 - **LinkedIn:** [Arslan Miraj](https://www.linkedin.com/in/arslan-miraj/)
 - **GitHub:** [Arslan-Miraj](https://github.com/Arslan-Miraj)
-- **Email:**arslanmiraj131.com
+- **Email:** arslanmiraj131@gmail.com
 
 
