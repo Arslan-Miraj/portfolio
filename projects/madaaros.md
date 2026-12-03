@@ -25,8 +25,7 @@ A multi-tenant platform serving multiple schools through a shared application ar
 - **Backend:** NestJS, TypeScript
 - **Frontend:** React, TypeScript
 - **Database:** PostgreSQL, Prisma
-- **Mobile:** React Native, Expo
-- **Face Recognition:** face-api.js
+- **Mobile:** React Native
 - **Architecture:** Multi-tenant, separate database per school
 
 ## Scale
@@ -48,3 +47,5 @@ Coming soon.
 ---
 
 *The source code is maintained in a private repository.*
+
+
