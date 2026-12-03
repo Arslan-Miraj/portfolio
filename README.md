@@ -82,3 +82,15 @@ A unified platform connecting school operations, academics, attendance, transpor
 *Source code is maintained privately.*
 
 ---
+
+---
+
+### Contact
+
+I'm open to opportunities, collaborations, and interesting engineering challenges.
+
+- **LinkedIn:** [Arslan Miraj](https://www.linkedin.com/in/arslan-miraj/)
+- **GitHub:** [Arslan-Miraj](https://github.com/Arslan-Miraj)
+- **Email:** your-email@example.com
+
+
